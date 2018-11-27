@@ -1,9 +1,8 @@
 # Instalation:
 
-git clone git@github.com:svetlana-topalova/news-portal.git projectname
-cd projectname
-composer install
+* git clone https://github.com/silverhawk12/E-man-API.git
+* cd projectname
+* composer install
+* Copy .env.example to .env
+* php artisan migrate:refresh --seed
 
-Create a database and inform .env
-php artisan migrate --seed to create and populate tables.
-Optional: import into database test.news.sql
